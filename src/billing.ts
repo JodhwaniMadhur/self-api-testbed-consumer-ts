@@ -5,13 +5,13 @@ import { fetchCharges } from "./client";
 export function totalRevenue(payload: any) {
   let total = 0;
   for (const charge of payload.data) {
-    total += charge.amount;
+    total += charge.amount.cents;
   }
   return total;
 }
 
 export function largestCharge(payload: any) {
-  return Math.max(...payload.data.map((charge: any) => charge.amount));
+  return Math.max(...payload.data.map((charge: any) => charge.amount.cents));
 }
 
 export async function monthlyReport() {
