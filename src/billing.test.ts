@@ -3,8 +3,8 @@ import { largestCharge, totalRevenue } from "./billing";
 
 const PAYLOAD = {
   data: [
-    { id: "ch_1", amount: 1200, currency: "usd" },
-    { id: "ch_2", amount: 800, currency: "usd" },
+    { id: "ch_1", volts: { value: 1200 }, currency: "usd" },
+    { id: "ch_2", volts: { value: 800 }, currency: "usd" },
   ],
 };
 
